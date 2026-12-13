@@ -1,5 +1,4 @@
-"""
-Taste of Home: One Line, One Trick.
+"""Taste of Home: One Line, One Trick.
 
 Writes one line naming a dish and the single trick that makes it
 taste like home, to /output/entry.txt.
